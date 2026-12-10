@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 1 | 0 | 1 | 0 | 1 | 15 |
-| 360d | 2025-12-14 | 1 | 2 | 1 | 3 | 1 | 22 |
-| last720d | 2024-12-19 | 3 | 4 | 1 | 6 | 1 | 41 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 1 | 0 | 1 | 0 | 1 | 15 |
+| 360d | 2025-12-15 | 1 | 2 | 1 | 3 | 1 | 22 |
+| last720d | 2024-12-20 | 3 | 4 | 1 | 6 | 1 | 41 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for imgcat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:44:46Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:53:27Z._
